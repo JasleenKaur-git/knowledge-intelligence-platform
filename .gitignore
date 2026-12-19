@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment-specific secrets
+.env.*
+!.env.example
+
+# IDE and editor temporary files
+*.swp
+*.swo
