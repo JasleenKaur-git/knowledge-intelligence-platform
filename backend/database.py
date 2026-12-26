@@ -17,3 +17,14 @@ def get_supabase_client() -> Client:
         raise ValueError("Supabase credentials are missing.")
 
     return create_client(supabase_url, supabase_key)
+
+def get_backend_supabase_client() -> Client:
+    """Create a privileged Supabase client for backend operations."""
+
+    supabase_url = os.getenv("SUPABASE_URL")
+    secret_key = os.getenv("BACKEND_SUPABASE_SECRET_KEY")
+
+    if not supabase_url or not secret_key:
+        raise ValueError("Backend Supabase credentials are missing.")
+
+    return create_client(supabase_url, secret_key)

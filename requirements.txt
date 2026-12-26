@@ -1,6 +1,12 @@
+
 streamlit
 python-dotenv
 supabase
+fastapi
+uvicorn
+email-validator
+cryptography
+requests
 pypdf
 python-docx
 beautifulsoup4
